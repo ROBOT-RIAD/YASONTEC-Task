@@ -5,3 +5,4 @@ venv/
 receipts.db
 output/*.docx
 output/*.pdf
+.env
